@@ -95,7 +95,7 @@ export default async function LocalBusinessPage() {
           </div>
           <div className="card-grid">
             {localServices.map((service) => (
-              <article key={service.name} className="note-card">
+              <article key={service.name} data-nstp-business-name={service.name} className="note-card">
                 <span className="eyebrow small">{service.category}</span>
                 <h3>{service.name}</h3>
                 <p>{service.description}</p>
