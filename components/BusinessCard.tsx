@@ -17,7 +17,7 @@ export default function BusinessCard({
   const detailsUrl = `/local-business/${business.slug}`;
 
   return (
-    <article className="business-card">
+    <article data-nstp-business-name={business.name} className="business-card">
       <TrackedBusinessLink
         href={detailsUrl}
         business={business.name}
