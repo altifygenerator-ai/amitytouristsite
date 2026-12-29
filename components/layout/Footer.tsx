@@ -31,6 +31,7 @@ const footerGroups = [
       { href: "/local-business", label: "Local Businesses" },
       { href: "/contact", label: "Get Listed or Sponsor" },
       { href: "/submit-event", label: "Submit Event" },
+      { href: "https://natural-state-illustrated.printify.me/", label: "Shop Arkansas" },
     ],
   },
   {
