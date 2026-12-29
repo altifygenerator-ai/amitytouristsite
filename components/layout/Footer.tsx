@@ -1,4 +1,5 @@
 import Link from "next/link";
+import ShopArkansasLink from "./ShopArkansasLink";
 import { sisterSites } from "@/data/amity";
 
 const footerGroups = [
@@ -57,7 +58,9 @@ function FooterGroup({
       <h4>{title}</h4>
       <div className="footer-link-list">
         {links.map((link) =>
-          link.href.startsWith("http") ? (
+          link.href === "https://natural-state-illustrated.printify.me/" ? (
+            <ShopArkansasLink key={`${title}-${link.href}`} placement="footer" />
+          ) : link.href.startsWith("http") ? (
             <a key={`${title}-${link.href}`} href={link.href} target="_blank" rel="noopener noreferrer">
               {link.label}
             </a>

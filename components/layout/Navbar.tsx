@@ -1,6 +1,7 @@
 "use client";
 
 import Link from "next/link";
+import ShopArkansasLink from "./ShopArkansasLink";
 import { useState } from "react";
 import { businessLinks, guideLinks, sisterSites } from "@/data/amity";
 
@@ -36,9 +37,7 @@ export default function Navbar() {
                   {link.label}
                 </Link>
               ))}
-              <a href="https://natural-state-illustrated.printify.me/" target="_blank" rel="noopener noreferrer">
-                Shop Arkansas
-              </a>
+              <ShopArkansasLink placement="desktop_nav" />
             </div>
           </div>
 
@@ -92,9 +91,7 @@ export default function Navbar() {
                   {link.label}
                 </Link>
               ))}
-              <a href="https://natural-state-illustrated.printify.me/" target="_blank" rel="noopener noreferrer" onClick={() => setOpen(false)}>
-                Shop Arkansas
-              </a>
+              <ShopArkansasLink placement="mobile_nav" onClick={() => setOpen(false)} />
             </div>
 
             <div className="mobile-menu-group">
