@@ -973,14 +973,31 @@ h3 {
   }
 
   .hero {
-    min-height: 660px;
+    min-height: 560px;
     height: auto;
-    padding: 92px 0;
+    padding: 48px 0;
     background-position: center;
   }
 
   .hero::before {
     background: rgba(246, 239, 227, 0.88);
+  }
+
+  .hero h1 {
+    font-size: clamp(2.35rem, 9vw, 3.5rem);
+    line-height: 1.08;
+    margin-bottom: 16px;
+  }
+
+  .hero-description {
+    font-size: 1.05rem;
+    line-height: 1.55;
+    margin-bottom: 22px;
+  }
+
+  .hero-note {
+    margin-top: 22px;
+    padding: 14px 16px;
   }
 
   .section {
