@@ -36,6 +36,9 @@ export default function Navbar() {
                   {link.label}
                 </Link>
               ))}
+              <a href="https://natural-state-illustrated.printify.me/" target="_blank" rel="noopener noreferrer">
+                Shop Arkansas
+              </a>
             </div>
           </div>
 
@@ -89,6 +92,9 @@ export default function Navbar() {
                   {link.label}
                 </Link>
               ))}
+              <a href="https://natural-state-illustrated.printify.me/" target="_blank" rel="noopener noreferrer" onClick={() => setOpen(false)}>
+                Shop Arkansas
+              </a>
             </div>
 
             <div className="mobile-menu-group">
